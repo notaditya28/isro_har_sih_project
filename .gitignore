@@ -1,0 +1,74 @@
+# Note: git has no trailing comments on pattern lines -- "foo/  # why" is a
+# pattern containing a hash, not a pattern plus a comment. Comments go above.
+
+# --- recorded footage and anything derived from it -------------------------
+# The trial videos show the team's faces and run to several GB. Frames pulled
+# from them carry the same people, so overlay stills, training-batch mosaics
+# and check images are excluded too.
+videos/
+temp_videos/
+*.mp4
+*.mov
+demo_frame_*.jpg
+demo_splash.jpg
+autolabel_check*.jpg
+sample_annotated_*.jpg
+setup_check/
+setup_check_*/
+
+# --- datasets --------------------------------------------------------------
+# Thousands of extracted frames; regenerate with autolabel.py from the clips.
+dataset_auto/
+dataset_roboflow/
+dataset_yolo/
+dataset_yolo_clean/
+*.zip
+
+# --- model weights and training output -------------------------------------
+# best.pt IS tracked: it is the shipping detector and the repo is useless
+# without it. These are not.
+#   yolo11n.pt  - upstream pretrained base, re-downloaded by ultralytics
+#   best_v2.pt  - the retrain that scored worse; see README
+#   runs/       - training plots and val batches, which show dataset frames
+#   models/     - hand_landmarker.task, fetched from Google on demand
+yolo11n.pt
+best_v2.pt
+weights/
+runs/
+models/
+
+# --- identifying data ------------------------------------------------------
+# Holds a Google Drive file id for each of the 355 clips. On a public repo
+# those ids can hand anyone the footage, which shows the team. Keep it local.
+dataset_split.json
+
+# --- machine-specific ------------------------------------------------------
+# Fitted to one camera position; re-run calibrate.py on a new setup.
+desk_calibration.json
+trace.txt
+
+# --- intermediate results --------------------------------------------------
+# sweep_final.json is kept as the result the README quotes. The rest are
+# rungs of the A/B ladder that produced it.
+sweep_results.json
+sweep_v2.json
+sweep_v3_*.json
+sweep_v4_*.json
+sweep_v2w_*.json
+
+# --- rendered deck output --------------------------------------------------
+deck_png/
+orig_png/
+
+# --- python ----------------------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- editors and OS --------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

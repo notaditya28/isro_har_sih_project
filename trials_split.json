@@ -1,0 +1,5530 @@
+{
+  "train": [
+    {
+      "trial": "train_000",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235306.mp4",
+          "name": "VID20260907235306.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:53:06",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 208,
+          "duration": 6.93,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235307122.mp4",
+          "name": "VID_20260907_235307122.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:53:07",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 231,
+          "duration": 7.73,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2763.MOV",
+          "name": "IMG_2763.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:53:08",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 221,
+          "duration": 7.37,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_53_10_Pro.mp4",
+          "name": "WIN_20260907_23_53_10_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:53:10",
+          "time_source": "filename",
+          "fps": 20.06,
+          "frames": 208,
+          "duration": 10.37,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_001",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235331.mp4",
+          "name": "VID20260907235331.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:53:31",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 351,
+          "duration": 11.69,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235332040.mp4",
+          "name": "VID_20260907_235332040.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:53:32",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 351,
+          "duration": 11.75,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2764.MOV",
+          "name": "IMG_2764.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:53:33",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 340,
+          "duration": 11.33,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_53_35_Pro.mp4",
+          "name": "WIN_20260907_23_53_35_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:53:35",
+          "time_source": "filename",
+          "fps": 20.02,
+          "frames": 270,
+          "duration": 13.49,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_002",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011529.mp4",
+          "name": "20260909_011529.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:15:29",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 265,
+          "duration": 8.83,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_15_30_Pro.mp4",
+          "name": "WIN_20260909_01_15_30_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:15:30",
+          "time_source": "filename",
+          "fps": 30.03,
+          "frames": 284,
+          "duration": 9.46,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2788.MOV",
+          "name": "IMG_2788.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:15:30",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 242,
+          "duration": 8.07,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_003",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_11_02_Pro.mp4",
+          "name": "WIN_20260909_01_11_02_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:11:02",
+          "time_source": "filename",
+          "fps": 20.02,
+          "frames": 197,
+          "duration": 9.84,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2779.MOV",
+          "name": "IMG_2779.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:11:02",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 275,
+          "duration": 9.17,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_004",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907231017.mp4",
+          "name": "VID20260907231017.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:10:17",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 290,
+          "duration": 9.66,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_231018638.mp4",
+          "name": "VID_20260907_231018638.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:10:18",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 290,
+          "duration": 9.71,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2757.MOV",
+          "name": "IMG_2757.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:10:20",
+          "time_source": "quicktime+IST",
+          "fps": 29.99,
+          "frames": 269,
+          "duration": 8.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_10_22_Pro.mp4",
+          "name": "WIN_20260907_23_10_22_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:10:22",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 318,
+          "duration": 10.58,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_005",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_13_01_Pro.mp4",
+          "name": "WIN_20260909_01_13_01_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:13:01",
+          "time_source": "filename",
+          "fps": 20.04,
+          "frames": 160,
+          "duration": 7.99,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2782.MOV",
+          "name": "IMG_2782.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:13:01",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 209,
+          "duration": 6.97,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_006",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907230403.mp4",
+          "name": "VID20260907230403.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:04:03",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 326,
+          "duration": 10.86,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_230403796.mp4",
+          "name": "VID_20260907_230403796.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:04:03",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 339,
+          "duration": 11.35,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2755.MOV",
+          "name": "IMG_2755.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:04:04",
+          "time_source": "quicktime+IST",
+          "fps": 29.99,
+          "frames": 332,
+          "duration": 11.07,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_04_07_Pro.mp4",
+          "name": "WIN_20260907_23_04_07_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:04:07",
+          "time_source": "filename",
+          "fps": 30.08,
+          "frames": 361,
+          "duration": 12.0,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_007",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907230014.mp4",
+          "name": "VID20260907230014.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:00:14",
+          "time_source": "filename",
+          "fps": 25.17,
+          "frames": 255,
+          "duration": 10.13,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_230015291.mp4",
+          "name": "VID_20260907_230015291.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:00:15",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 298,
+          "duration": 9.98,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2753.MOV",
+          "name": "IMG_2753.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:00:16",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 311,
+          "duration": 10.37,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_00_19_Pro.mp4",
+          "name": "WIN_20260907_23_00_19_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:00:19",
+          "time_source": "filename",
+          "fps": 20.01,
+          "frames": 236,
+          "duration": 11.79,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_008",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235536.mp4",
+          "name": "VID20260907235536.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:55:36",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 307,
+          "duration": 10.23,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235537871.mp4",
+          "name": "VID_20260907_235537871.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:55:37",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 286,
+          "duration": 9.57,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2767.MOV",
+          "name": "IMG_2767.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:55:38",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 303,
+          "duration": 10.1,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_55_41_Pro.mp4",
+          "name": "WIN_20260907_23_55_41_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:55:41",
+          "time_source": "filename",
+          "fps": 30.09,
+          "frames": 312,
+          "duration": 10.37,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_009",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907230204.mp4",
+          "name": "VID20260907230204.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:02:04",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 413,
+          "duration": 13.76,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_230205444.mp4",
+          "name": "VID_20260907_230205444.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:02:05",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 400,
+          "duration": 13.39,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2754.MOV",
+          "name": "IMG_2754.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:02:06",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 419,
+          "duration": 13.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_02_09_Pro.mp4",
+          "name": "WIN_20260907_23_02_09_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:02:09",
+          "time_source": "filename",
+          "fps": 20.01,
+          "frames": 299,
+          "duration": 14.95,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_010",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_05_28_Pro.mp4",
+          "name": "WIN_20260909_01_05_28_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:05:28",
+          "time_source": "filename",
+          "fps": 20.07,
+          "frames": 141,
+          "duration": 7.03,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2772.MOV",
+          "name": "IMG_2772.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:05:29",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 206,
+          "duration": 6.87,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_011",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_07_36_Pro.mp4",
+          "name": "WIN_20260909_01_07_36_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:07:36",
+          "time_source": "filename",
+          "fps": 28.75,
+          "frames": 167,
+          "duration": 5.81,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2776.MOV",
+          "name": "IMG_2776.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:07:37",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 166,
+          "duration": 5.53,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_012",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907230753.mp4",
+          "name": "VID20260907230753.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:07:53",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 344,
+          "duration": 11.46,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_230756149.mp4",
+          "name": "VID_20260907_230756149.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:07:56",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 321,
+          "duration": 10.75,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2756.MOV",
+          "name": "IMG_2756.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:07:57",
+          "time_source": "quicktime+IST",
+          "fps": 29.99,
+          "frames": 292,
+          "duration": 9.74,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_07_59_Pro.mp4",
+          "name": "WIN_20260907_23_07_59_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:07:59",
+          "time_source": "filename",
+          "fps": 29.39,
+          "frames": 309,
+          "duration": 10.51,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_013",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907225426.mp4",
+          "name": "VID20260907225426.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T22:54:26",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 269,
+          "duration": 8.96,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_225426914.mp4",
+          "name": "VID_20260907_225426914.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T22:54:26",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 268,
+          "duration": 8.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2749.MOV",
+          "name": "IMG_2749.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T22:54:27",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 278,
+          "duration": 9.27,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_22_54_28_Pro.mp4",
+          "name": "WIN_20260907_22_54_28_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T22:54:28",
+          "time_source": "filename",
+          "fps": 30.07,
+          "frames": 372,
+          "duration": 12.37,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_014",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235442.mp4",
+          "name": "VID20260907235442.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:54:42",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 249,
+          "duration": 8.29,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235442594.mp4",
+          "name": "VID_20260907_235442594.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:54:42",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 296,
+          "duration": 9.91,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2766.MOV",
+          "name": "IMG_2766.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:54:43",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 265,
+          "duration": 8.83,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_54_46_Pro.mp4",
+          "name": "WIN_20260907_23_54_46_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:54:46",
+          "time_source": "filename",
+          "fps": 30.04,
+          "frames": 323,
+          "duration": 10.75,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_015",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_11_40_Pro.mp4",
+          "name": "WIN_20260909_01_11_40_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:11:40",
+          "time_source": "filename",
+          "fps": 19.59,
+          "frames": 137,
+          "duration": 6.99,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2780.MOV",
+          "name": "IMG_2780.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:11:41",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 180,
+          "duration": 6.0,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_016",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2748.MOV",
+          "name": "IMG_2748.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T22:53:44",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 121,
+          "duration": 4.03,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_22_53_46_Pro.mp4",
+          "name": "WIN_20260907_22_53_46_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T22:53:46",
+          "time_source": "filename",
+          "fps": 30.09,
+          "frames": 170,
+          "duration": 5.65,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_017",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907231128.mp4",
+          "name": "VID20260907231128.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:11:28",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 399,
+          "duration": 13.29,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_231130483.mp4",
+          "name": "VID_20260907_231130483.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:11:30",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 369,
+          "duration": 12.35,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2758.MOV",
+          "name": "IMG_2758.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:11:31",
+          "time_source": "quicktime+IST",
+          "fps": 29.99,
+          "frames": 376,
+          "duration": 12.54,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_11_34_Pro.mp4",
+          "name": "WIN_20260907_23_11_34_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:11:34",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 416,
+          "duration": 13.84,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_018",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_13_20_Pro.mp4",
+          "name": "WIN_20260909_01_13_20_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:13:20",
+          "time_source": "filename",
+          "fps": 20.03,
+          "frames": 176,
+          "duration": 8.79,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2783.MOV",
+          "name": "IMG_2783.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:13:20",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 238,
+          "duration": 7.93,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_019",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011630.mp4",
+          "name": "20260909_011630.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:16:30",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 306,
+          "duration": 10.2,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_16_30_Pro.mp4",
+          "name": "WIN_20260909_01_16_30_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:16:30",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 329,
+          "duration": 10.95,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2791.MOV",
+          "name": "IMG_2791.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:16:30",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 315,
+          "duration": 10.5,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_020",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_08_42_Pro.mp4",
+          "name": "WIN_20260909_01_08_42_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:08:42",
+          "time_source": "filename",
+          "fps": 24.23,
+          "frames": 140,
+          "duration": 5.78,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2778.MOV",
+          "name": "IMG_2778.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:08:43",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 162,
+          "duration": 5.4,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_021",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235420.mp4",
+          "name": "VID20260907235420.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:54:20",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 274,
+          "duration": 9.13,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235421703.mp4",
+          "name": "VID_20260907_235421703.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:54:21",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 276,
+          "duration": 9.24,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2765.MOV",
+          "name": "IMG_2765.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:54:22",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 270,
+          "duration": 9.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_54_25_Pro.mp4",
+          "name": "WIN_20260907_23_54_25_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:54:25",
+          "time_source": "filename",
+          "fps": 30.08,
+          "frames": 298,
+          "duration": 9.91,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_022",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_22_58_11_Pro.mp4",
+          "name": "WIN_20260907_22_58_11_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T22:58:11",
+          "time_source": "filename",
+          "fps": 25.11,
+          "frames": 129,
+          "duration": 5.14,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907225817.mp4",
+          "name": "VID20260907225817.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T22:58:17",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 213,
+          "duration": 7.1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_225818738.mp4",
+          "name": "VID_20260907_225818738.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T22:58:18",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 217,
+          "duration": 7.26,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2751.MOV",
+          "name": "IMG_2751.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T22:58:19",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 239,
+          "duration": 7.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_22_58_22_Pro.mp4",
+          "name": "WIN_20260907_22_58_22_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T22:58:22",
+          "time_source": "filename",
+          "fps": 21.57,
+          "frames": 205,
+          "duration": 9.51,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_023",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235156.mp4",
+          "name": "VID20260907235156.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:51:56",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 337,
+          "duration": 11.23,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235157821.mp4",
+          "name": "VID_20260907_235157821.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:51:57",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 337,
+          "duration": 11.28,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2761.MOV",
+          "name": "IMG_2761.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:51:59",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 357,
+          "duration": 11.9,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_52_01_Pro.mp4",
+          "name": "WIN_20260907_23_52_01_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:52:01",
+          "time_source": "filename",
+          "fps": 20.01,
+          "frames": 243,
+          "duration": 12.15,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_024",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235619.mp4",
+          "name": "VID20260907235619.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:56:19",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 291,
+          "duration": 9.69,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235620300.mp4",
+          "name": "VID_20260907_235620300.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:56:20",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 269,
+          "duration": 9.01,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2769.MOV",
+          "name": "IMG_2769.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:56:21",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 257,
+          "duration": 8.57,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_56_23_Pro.mp4",
+          "name": "WIN_20260907_23_56_23_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:56:23",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 292,
+          "duration": 9.71,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_025",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_12_43_Pro.mp4",
+          "name": "WIN_20260909_01_12_43_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:12:43",
+          "time_source": "filename",
+          "fps": 19.63,
+          "frames": 153,
+          "duration": 7.79,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_026",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907225909.mp4",
+          "name": "VID20260907225909.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T22:59:09",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 265,
+          "duration": 8.83,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_225910919.mp4",
+          "name": "VID_20260907_225910919.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T22:59:10",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 275,
+          "duration": 9.21,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2752.MOV",
+          "name": "IMG_2752.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T22:59:11",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 333,
+          "duration": 11.1,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_22_59_14_Pro.mp4",
+          "name": "WIN_20260907_22_59_14_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T22:59:14",
+          "time_source": "filename",
+          "fps": 19.84,
+          "frames": 227,
+          "duration": 11.44,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_027",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235103.mp4",
+          "name": "VID20260907235103.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:51:03",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 311,
+          "duration": 10.36,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235104053.mp4",
+          "name": "VID_20260907_235104053.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:51:04",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 306,
+          "duration": 10.24,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2760.MOV",
+          "name": "IMG_2760.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:51:04",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 321,
+          "duration": 10.7,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_51_07_Pro.mp4",
+          "name": "WIN_20260907_23_51_07_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:51:07",
+          "time_source": "filename",
+          "fps": 19.59,
+          "frames": 227,
+          "duration": 11.59,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_028",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_08_00_Pro.mp4",
+          "name": "WIN_20260909_01_08_00_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:08:00",
+          "time_source": "filename",
+          "fps": 30.04,
+          "frames": 187,
+          "duration": 6.23,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2777.MOV",
+          "name": "IMG_2777.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:08:00",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 177,
+          "duration": 5.9,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_029",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011702.mp4",
+          "name": "20260909_011702.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:17:02",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 313,
+          "duration": 10.43,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_17_02_Pro.mp4",
+          "name": "WIN_20260909_01_17_02_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:17:02",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 305,
+          "duration": 10.15,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2792.MOV",
+          "name": "IMG_2792.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:17:03",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 291,
+          "duration": 9.7,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_030",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_015018.mp4",
+          "name": "20260909_015018.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:50:18",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 228,
+          "duration": 7.6,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_015018995.mp4",
+          "name": "VID_20260909_015018995.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:50:18",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 465,
+          "duration": 7.75,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_50_19_Pro.mp4",
+          "name": "WIN_20260909_01_50_19_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:50:19",
+          "time_source": "filename",
+          "fps": 29.13,
+          "frames": 248,
+          "duration": 8.51,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2840.MOV",
+          "name": "IMG_2840.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:50:20",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 223,
+          "duration": 7.43,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_031",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013442.mp4",
+          "name": "20260909_013442.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:34:42",
+          "time_source": "filename",
+          "fps": 29.85,
+          "frames": 199,
+          "duration": 6.67,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013442573.mp4",
+          "name": "VID_20260909_013442573.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:34:42",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 191,
+          "duration": 6.39,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_34_43_Pro.mp4",
+          "name": "WIN_20260909_01_34_43_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:34:43",
+          "time_source": "filename",
+          "fps": 20.02,
+          "frames": 132,
+          "duration": 6.59,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2802.MOV",
+          "name": "IMG_2802.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:34:43",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 180,
+          "duration": 6.0,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_032",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_015034.mp4",
+          "name": "20260909_015034.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:50:34",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 228,
+          "duration": 7.6,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_015034483.mp4",
+          "name": "VID_20260909_015034483.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:50:34",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 501,
+          "duration": 8.35,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_50_35_Pro.mp4",
+          "name": "WIN_20260909_01_50_35_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:50:35",
+          "time_source": "filename",
+          "fps": 29.38,
+          "frames": 268,
+          "duration": 9.12,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2841.MOV",
+          "name": "IMG_2841.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:50:35",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 241,
+          "duration": 8.03,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_033",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013157476.mp4",
+          "name": "VID_20260909_013157476.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:31:57",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 138,
+          "duration": 4.62,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_31_58_Pro.mp4",
+          "name": "WIN_20260909_01_31_58_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:31:58",
+          "time_source": "filename",
+          "fps": 20.03,
+          "frames": 100,
+          "duration": 4.99,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013158.mp4",
+          "name": "20260909_013158.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:31:58",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 133,
+          "duration": 4.43,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_034",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_51_26_Pro.mp4",
+          "name": "WIN_20260909_01_51_26_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:51:26",
+          "time_source": "filename",
+          "fps": 30.1,
+          "frames": 185,
+          "duration": 6.15,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_015126.mp4",
+          "name": "20260909_015126.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:51:26",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 175,
+          "duration": 5.83,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_015126242.mp4",
+          "name": "VID_20260909_015126242.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:51:26",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 349,
+          "duration": 5.82,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2843.MOV",
+          "name": "IMG_2843.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:51:27",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 170,
+          "duration": 5.67,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_035",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_51_49_Pro.mp4",
+          "name": "WIN_20260909_01_51_49_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:51:49",
+          "time_source": "filename",
+          "fps": 30.04,
+          "frames": 199,
+          "duration": 6.63,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_015149.mp4",
+          "name": "20260909_015149.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:51:49",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 193,
+          "duration": 6.43,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_015149088.mp4",
+          "name": "VID_20260909_015149088.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:51:49",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 399,
+          "duration": 6.65,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2844.MOV",
+          "name": "IMG_2844.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:51:50",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 188,
+          "duration": 6.27,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_036",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_47_51_Pro.mp4",
+          "name": "WIN_20260909_01_47_51_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:47:51",
+          "time_source": "filename",
+          "fps": 19.68,
+          "frames": 177,
+          "duration": 8.99,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014751.mp4",
+          "name": "20260909_014751.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:47:51",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 242,
+          "duration": 8.07,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014751048.mp4",
+          "name": "VID_20260909_014751048.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:47:51",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 477,
+          "duration": 7.95,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2831.MOV",
+          "name": "IMG_2831.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:47:52",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 249,
+          "duration": 8.3,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_037",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014558.mp4",
+          "name": "20260909_014558.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:45:58",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 185,
+          "duration": 6.17,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014558566.mp4",
+          "name": "VID_20260909_014558566.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:45:58",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 377,
+          "duration": 6.29,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_45_59_Pro.mp4",
+          "name": "WIN_20260909_01_45_59_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:45:59",
+          "time_source": "filename",
+          "fps": 20.03,
+          "frames": 183,
+          "duration": 9.14,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2825.MOV",
+          "name": "IMG_2825.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:45:59",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 173,
+          "duration": 5.77,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_038",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013523.mp4",
+          "name": "20260909_013523.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:35:23",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 173,
+          "duration": 5.77,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_35_24_Pro.mp4",
+          "name": "WIN_20260909_01_35_24_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:35:24",
+          "time_source": "filename",
+          "fps": 19.69,
+          "frames": 110,
+          "duration": 5.59,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013524067.mp4",
+          "name": "VID_20260909_013524067.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:35:24",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 148,
+          "duration": 4.95,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2805.MOV",
+          "name": "IMG_2805.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:35:24",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 155,
+          "duration": 5.17,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_039",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_34_16_Pro.mp4",
+          "name": "WIN_20260909_01_34_16_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:34:16",
+          "time_source": "filename",
+          "fps": 19.51,
+          "frames": 109,
+          "duration": 5.59,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013416.mp4",
+          "name": "20260909_013416.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:34:16",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 162,
+          "duration": 5.4,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013416260.mp4",
+          "name": "VID_20260909_013416260.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:34:16",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 138,
+          "duration": 4.62,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2800.MOV",
+          "name": "IMG_2800.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:34:17",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 154,
+          "duration": 5.13,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_040",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014634745.mp4",
+          "name": "VID_20260909_014634745.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:46:34",
+          "time_source": "filename",
+          "fps": 59.97,
+          "frames": 513,
+          "duration": 8.55,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_46_35_Pro.mp4",
+          "name": "WIN_20260909_01_46_35_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:46:35",
+          "time_source": "filename",
+          "fps": 19.8,
+          "frames": 179,
+          "duration": 9.04,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014635.mp4",
+          "name": "20260909_014635.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:46:35",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 220,
+          "duration": 7.33,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2827.MOV",
+          "name": "IMG_2827.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:46:35",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 239,
+          "duration": 7.97,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_041",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013336.mp4",
+          "name": "20260909_013336.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:33:36",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 179,
+          "duration": 5.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013336395.mp4",
+          "name": "VID_20260909_013336395.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:33:36",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 164,
+          "duration": 5.49,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_33_37_Pro.mp4",
+          "name": "WIN_20260909_01_33_37_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:33:37",
+          "time_source": "filename",
+          "fps": 20.07,
+          "frames": 123,
+          "duration": 6.13,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2799.MOV",
+          "name": "IMG_2799.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:33:37",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 167,
+          "duration": 5.57,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_042",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014732.mp4",
+          "name": "20260909_014732.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:47:32",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 231,
+          "duration": 7.7,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014732262.mp4",
+          "name": "VID_20260909_014732262.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:47:32",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 399,
+          "duration": 6.65,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_47_33_Pro.mp4",
+          "name": "WIN_20260909_01_47_33_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:47:33",
+          "time_source": "filename",
+          "fps": 19.68,
+          "frames": 166,
+          "duration": 8.43,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2830.MOV",
+          "name": "IMG_2830.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:47:33",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 238,
+          "duration": 7.93,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_043",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_45_44_Pro.mp4",
+          "name": "WIN_20260909_01_45_44_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:45:44",
+          "time_source": "filename",
+          "fps": 19.78,
+          "frames": 163,
+          "duration": 8.24,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014544.mp4",
+          "name": "20260909_014544.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:45:44",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 219,
+          "duration": 7.3,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014544380.mp4",
+          "name": "VID_20260909_014544380.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:45:44",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 422,
+          "duration": 7.04,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2824.MOV",
+          "name": "IMG_2824.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:45:45",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 205,
+          "duration": 6.83,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_044",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013456867.mp4",
+          "name": "VID_20260909_013456867.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:34:56",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 170,
+          "duration": 5.69,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_34_57_Pro.mp4",
+          "name": "WIN_20260909_01_34_57_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:34:57",
+          "time_source": "filename",
+          "fps": 19.75,
+          "frames": 122,
+          "duration": 6.18,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013457.mp4",
+          "name": "20260909_013457.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:34:57",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 198,
+          "duration": 6.6,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2803.MOV",
+          "name": "IMG_2803.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:34:57",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 159,
+          "duration": 5.3,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_045",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013646.mp4",
+          "name": "20260909_013646.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:36:46",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 198,
+          "duration": 6.6,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013646293.mp4",
+          "name": "VID_20260909_013646293.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:36:46",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 186,
+          "duration": 6.23,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_36_47_Pro.mp4",
+          "name": "WIN_20260909_01_36_47_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:36:47",
+          "time_source": "filename",
+          "fps": 20.07,
+          "frames": 124,
+          "duration": 6.18,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2808.MOV",
+          "name": "IMG_2808.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:36:47",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 182,
+          "duration": 6.07,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_046",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014456.mp4",
+          "name": "20260909_014456.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:44:56",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 152,
+          "duration": 5.07,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014456344.mp4",
+          "name": "VID_20260909_014456344.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:44:56",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 327,
+          "duration": 5.45,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_44_57_Pro.mp4",
+          "name": "WIN_20260909_01_44_57_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:44:57",
+          "time_source": "filename",
+          "fps": 20.07,
+          "frames": 149,
+          "duration": 7.43,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2822.MOV",
+          "name": "IMG_2822.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:44:57",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 173,
+          "duration": 5.77,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_047",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_46_19_Pro.mp4",
+          "name": "WIN_20260909_01_46_19_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:46:19",
+          "time_source": "filename",
+          "fps": 20.05,
+          "frames": 180,
+          "duration": 8.98,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014619.mp4",
+          "name": "20260909_014619.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:46:19",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 257,
+          "duration": 8.57,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014619011.mp4",
+          "name": "VID_20260909_014619011.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:46:19",
+          "time_source": "filename",
+          "fps": 59.97,
+          "frames": 499,
+          "duration": 8.32,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2826.MOV",
+          "name": "IMG_2826.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:46:19",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 248,
+          "duration": 8.27,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_048",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_40_10_Pro.mp4",
+          "name": "WIN_20260909_01_40_10_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:40:10",
+          "time_source": "filename",
+          "fps": 30.12,
+          "frames": 81,
+          "duration": 2.69,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_049",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_41_11_Pro.mp4",
+          "name": "WIN_20260909_01_41_11_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:41:11",
+          "time_source": "filename",
+          "fps": 28.67,
+          "frames": 156,
+          "duration": 5.44,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014111.mp4",
+          "name": "20260909_014111.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:41:11",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 169,
+          "duration": 5.63,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014111103.mp4",
+          "name": "VID_20260909_014111103.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:41:11",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 151,
+          "duration": 5.06,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2818.MOV",
+          "name": "IMG_2818.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:41:12",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 155,
+          "duration": 5.17,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_050",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_37_24_Pro.mp4",
+          "name": "WIN_20260909_01_37_24_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:37:24",
+          "time_source": "filename",
+          "fps": 21.53,
+          "frames": 143,
+          "duration": 6.64,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013724.mp4",
+          "name": "20260909_013724.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:37:24",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 185,
+          "duration": 6.17,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013724219.mp4",
+          "name": "VID_20260909_013724219.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:37:24",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 181,
+          "duration": 6.06,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2809.MOV",
+          "name": "IMG_2809.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:37:25",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 191,
+          "duration": 6.37,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_051",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_33_03_Pro.mp4",
+          "name": "WIN_20260909_01_33_03_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:33:03",
+          "time_source": "filename",
+          "fps": 19.61,
+          "frames": 123,
+          "duration": 6.27,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013303.mp4",
+          "name": "20260909_013303.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:33:03",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 181,
+          "duration": 6.03,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013303466.mp4",
+          "name": "VID_20260909_013303466.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:33:03",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 154,
+          "duration": 5.16,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_052",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_38_10_Pro.mp4",
+          "name": "WIN_20260909_01_38_10_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:38:10",
+          "time_source": "filename",
+          "fps": 30.12,
+          "frames": 202,
+          "duration": 6.71,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013810.mp4",
+          "name": "20260909_013810.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:38:10",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 170,
+          "duration": 5.67,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013810285.mp4",
+          "name": "VID_20260909_013810285.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:38:10",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 166,
+          "duration": 5.56,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2812.MOV",
+          "name": "IMG_2812.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:38:11",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 164,
+          "duration": 5.47,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_053",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_015000735.mp4",
+          "name": "VID_20260909_015000735.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:50:00",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 483,
+          "duration": 8.05,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_50_01_Pro.mp4",
+          "name": "WIN_20260909_01_50_01_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:50:01",
+          "time_source": "filename",
+          "fps": 30.11,
+          "frames": 265,
+          "duration": 8.8,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_015001.mp4",
+          "name": "20260909_015001.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:50:01",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 228,
+          "duration": 7.6,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2839.MOV",
+          "name": "IMG_2839.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:50:01",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 243,
+          "duration": 8.1,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_054",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_34_29_Pro.mp4",
+          "name": "WIN_20260909_01_34_29_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:34:29",
+          "time_source": "filename",
+          "fps": 19.54,
+          "frames": 116,
+          "duration": 5.94,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013429.mp4",
+          "name": "20260909_013429.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:34:29",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 162,
+          "duration": 5.4,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013429309.mp4",
+          "name": "VID_20260909_013429309.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:34:29",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 153,
+          "duration": 5.12,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2801.MOV",
+          "name": "IMG_2801.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:34:30",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 141,
+          "duration": 4.7,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_055",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014659.mp4",
+          "name": "20260909_014659.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:46:59",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 234,
+          "duration": 7.8,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014659758.mp4",
+          "name": "VID_20260909_014659758.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:46:59",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 492,
+          "duration": 8.2,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_47_00_Pro.mp4",
+          "name": "WIN_20260909_01_47_00_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:47:00",
+          "time_source": "filename",
+          "fps": 20.02,
+          "frames": 181,
+          "duration": 9.04,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2828.MOV",
+          "name": "IMG_2828.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:47:00",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 244,
+          "duration": 8.13,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_056",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_40_25_Pro.mp4",
+          "name": "WIN_20260909_01_40_25_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:40:25",
+          "time_source": "filename",
+          "fps": 20.04,
+          "frames": 118,
+          "duration": 5.89,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014025.mp4",
+          "name": "20260909_014025.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:40:25",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 162,
+          "duration": 5.4,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014025370.mp4",
+          "name": "VID_20260909_014025370.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:40:25",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 155,
+          "duration": 5.19,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2816.MOV",
+          "name": "IMG_2816.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:40:26",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 165,
+          "duration": 5.5,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_057",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014527671.mp4",
+          "name": "VID_20260909_014527671.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:45:27",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 456,
+          "duration": 7.6,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_45_28_Pro.mp4",
+          "name": "WIN_20260909_01_45_28_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:45:28",
+          "time_source": "filename",
+          "fps": 19.54,
+          "frames": 157,
+          "duration": 8.03,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014528.mp4",
+          "name": "20260909_014528.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:45:28",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 234,
+          "duration": 7.8,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2823.MOV",
+          "name": "IMG_2823.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:45:28",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 225,
+          "duration": 7.5,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_058",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014038711.mp4",
+          "name": "VID_20260909_014038711.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:40:38",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 187,
+          "duration": 6.26,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_40_39_Pro.mp4",
+          "name": "WIN_20260909_01_40_39_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:40:39",
+          "time_source": "filename",
+          "fps": 29.0,
+          "frames": 194,
+          "duration": 6.69,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014039.mp4",
+          "name": "20260909_014039.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:40:39",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 188,
+          "duration": 6.27,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2817.MOV",
+          "name": "IMG_2817.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:40:39",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 176,
+          "duration": 5.87,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_059",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014947.mp4",
+          "name": "20260909_014947.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:49:47",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 225,
+          "duration": 7.5,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014947702.mp4",
+          "name": "VID_20260909_014947702.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:49:47",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 422,
+          "duration": 7.04,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_49_48_Pro.mp4",
+          "name": "WIN_20260909_01_49_48_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:49:48",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 228,
+          "duration": 7.59,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2838.MOV",
+          "name": "IMG_2838.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:49:48",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 201,
+          "duration": 6.7,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_060",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_37_41_Pro.mp4",
+          "name": "WIN_20260909_01_37_41_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:37:41",
+          "time_source": "filename",
+          "fps": 28.97,
+          "frames": 210,
+          "duration": 7.25,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013741.mp4",
+          "name": "20260909_013741.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:37:41",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 236,
+          "duration": 7.87,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013741106.mp4",
+          "name": "VID_20260909_013741106.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:37:41",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 199,
+          "duration": 6.66,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2810.MOV",
+          "name": "IMG_2810.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:37:42",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 205,
+          "duration": 6.83,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_061",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013545.mp4",
+          "name": "20260909_013545.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:35:45",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 146,
+          "duration": 4.87,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013545789.mp4",
+          "name": "VID_20260909_013545789.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:35:45",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 145,
+          "duration": 4.85,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_35_46_Pro.mp4",
+          "name": "WIN_20260909_01_35_46_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:35:46",
+          "time_source": "filename",
+          "fps": 20.05,
+          "frames": 103,
+          "duration": 5.14,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2806.MOV",
+          "name": "IMG_2806.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:35:46",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 126,
+          "duration": 4.2,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_35_56_Pro.mp4",
+          "name": "WIN_20260909_01_35_56_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:35:56",
+          "time_source": "filename",
+          "fps": 30.1,
+          "frames": 185,
+          "duration": 6.15,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013556.mp4",
+          "name": "20260909_013556.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:35:56",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 184,
+          "duration": 6.13,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013556498.mp4",
+          "name": "VID_20260909_013556498.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:35:56",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 172,
+          "duration": 5.76,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2807.MOV",
+          "name": "IMG_2807.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:35:57",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 157,
+          "duration": 5.23,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_062",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014406.mp4",
+          "name": "20260909_014406.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:44:06",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 145,
+          "duration": 4.83,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014406482.mp4",
+          "name": "VID_20260909_014406482.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:44:06",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 309,
+          "duration": 5.15,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2821.MOV",
+          "name": "IMG_2821.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:44:07",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 154,
+          "duration": 5.13,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_063",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_39_58_Pro.mp4",
+          "name": "WIN_20260909_01_39_58_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:39:58",
+          "time_source": "filename",
+          "fps": 30.03,
+          "frames": 75,
+          "duration": 2.5,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "train_064",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2797.MOV",
+          "name": "IMG_2797.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2003-05-04T18:11:19",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 159,
+          "duration": 5.3,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "train_065",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013830.mp4",
+          "name": "20260909_013830.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:38:30",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 176,
+          "duration": 5.87,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013830534.mp4",
+          "name": "VID_20260909_013830534.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:38:30",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 172,
+          "duration": 5.76,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_38_31_Pro.mp4",
+          "name": "WIN_20260909_01_38_31_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:38:31",
+          "time_source": "filename",
+          "fps": 30.06,
+          "frames": 191,
+          "duration": 6.35,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2813.MOV",
+          "name": "IMG_2813.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:38:31",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 164,
+          "duration": 5.47,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_066",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_04_12_Pro.mp4",
+          "name": "WIN_20260909_02_04_12_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:04:12",
+          "time_source": "filename",
+          "fps": 19.15,
+          "frames": 61,
+          "duration": 3.19,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020412058.mp4",
+          "name": "VID_20260909_020412058.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:04:12",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 149,
+          "duration": 2.48,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020412.mp4",
+          "name": "20260909_020412.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:04:12",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 89,
+          "duration": 2.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2850.MOV",
+          "name": "IMG_2850.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:04:13",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 83,
+          "duration": 2.77,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_067",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020440984.mp4",
+          "name": "VID_20260909_020440984.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:04:40",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 292,
+          "duration": 4.87,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_04_41_Pro.mp4",
+          "name": "WIN_20260909_02_04_41_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:04:41",
+          "time_source": "filename",
+          "fps": 19.61,
+          "frames": 97,
+          "duration": 4.95,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020441.mp4",
+          "name": "20260909_020441.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:04:41",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 140,
+          "duration": 4.67,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2851.MOV",
+          "name": "IMG_2851.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:04:41",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 133,
+          "duration": 4.43,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_068",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_03_36_Pro.mp4",
+          "name": "WIN_20260909_02_03_36_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:03:36",
+          "time_source": "filename",
+          "fps": 14.38,
+          "frames": 61,
+          "duration": 4.24,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020336182.mp4",
+          "name": "VID_20260909_020336182.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:03:36",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 201,
+          "duration": 3.35,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020336.mp4",
+          "name": "20260909_020336.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:03:36",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 122,
+          "duration": 4.07,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2849.MOV",
+          "name": "IMG_2849.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:03:37",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 106,
+          "duration": 3.53,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_069",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020457569.mp4",
+          "name": "VID_20260909_020457569.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:04:57",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 282,
+          "duration": 4.7,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_04_58_Pro.mp4",
+          "name": "WIN_20260909_02_04_58_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:04:58",
+          "time_source": "filename",
+          "fps": 20.01,
+          "frames": 106,
+          "duration": 5.3,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2852.MOV",
+          "name": "IMG_2852.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:04:58",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 132,
+          "duration": 4.4,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_070",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_06_20_Pro.mp4",
+          "name": "WIN_20260909_02_06_20_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:06:20",
+          "time_source": "filename",
+          "fps": 20.07,
+          "frames": 97,
+          "duration": 4.83,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020620370.mp4",
+          "name": "VID_20260909_020620370.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:06:20",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 248,
+          "duration": 4.14,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020620.mp4",
+          "name": "20260909_020620.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:06:20",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 133,
+          "duration": 4.43,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2853.MOV",
+          "name": "IMG_2853.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:06:21",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 137,
+          "duration": 4.57,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "train_071",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020239667.mp4",
+          "name": "VID_20260909_020239667.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:02:39",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 215,
+          "duration": 3.58,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020239.mp4",
+          "name": "20260909_020239.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:02:39",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 108,
+          "duration": 3.6,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_02_40_Pro.mp4",
+          "name": "WIN_20260909_02_02_40_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:02:40",
+          "time_source": "filename",
+          "fps": 14.4,
+          "frames": 59,
+          "duration": 4.1,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2847.MOV",
+          "name": "IMG_2847.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:02:40",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 105,
+          "duration": 3.5,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    }
+  ],
+  "val": [
+    {
+      "trial": "val_000",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011407.mp4",
+          "name": "20260909_011407.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:14:07",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 268,
+          "duration": 8.93,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2785.MOV",
+          "name": "IMG_2785.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:14:07",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 267,
+          "duration": 8.9,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_14_08_Pro.mp4",
+          "name": "WIN_20260909_01_14_08_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:14:08",
+          "time_source": "filename",
+          "fps": 19.65,
+          "frames": 167,
+          "duration": 8.5,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "val_001",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235239.mp4",
+          "name": "VID20260907235239.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:52:39",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 319,
+          "duration": 10.63,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235240011.mp4",
+          "name": "VID_20260907_235240011.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:52:40",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 329,
+          "duration": 11.01,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2762.MOV",
+          "name": "IMG_2762.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:52:41",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 310,
+          "duration": 10.33,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_52_44_Pro.mp4",
+          "name": "WIN_20260907_23_52_44_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:52:44",
+          "time_source": "filename",
+          "fps": 19.68,
+          "frames": 233,
+          "duration": 11.84,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "val_002",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2775.MOV",
+          "name": "IMG_2775.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:06:56",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 253,
+          "duration": 8.43,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_06_57_Pro.mp4",
+          "name": "WIN_20260909_01_06_57_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:06:57",
+          "time_source": "filename",
+          "fps": 30.08,
+          "frames": 232,
+          "duration": 7.71,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "val_003",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907235558.mp4",
+          "name": "VID20260907235558.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:55:58",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 303,
+          "duration": 10.09,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_235559420.mp4",
+          "name": "VID_20260907_235559420.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:55:59",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 278,
+          "duration": 9.31,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2768.MOV",
+          "name": "IMG_2768.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:56:00",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 274,
+          "duration": 9.13,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_56_03_Pro.mp4",
+          "name": "WIN_20260907_23_56_03_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:56:03",
+          "time_source": "filename",
+          "fps": 30.11,
+          "frames": 317,
+          "duration": 10.53,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "val_004",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011612.mp4",
+          "name": "20260909_011612.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:16:12",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 250,
+          "duration": 8.33,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_16_12_Pro.mp4",
+          "name": "WIN_20260909_01_16_12_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:16:12",
+          "time_source": "filename",
+          "fps": 30.08,
+          "frames": 259,
+          "duration": 8.61,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2790.MOV",
+          "name": "IMG_2790.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:16:12",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 226,
+          "duration": 7.53,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "val_005",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_06_14_Pro.mp4",
+          "name": "WIN_20260909_01_06_14_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:06:14",
+          "time_source": "filename",
+          "fps": 20.06,
+          "frames": 130,
+          "duration": 6.48,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2774.MOV",
+          "name": "IMG_2774.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:06:15",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 199,
+          "duration": 6.63,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "val_006",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_47_14_Pro.mp4",
+          "name": "WIN_20260909_01_47_14_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:47:14",
+          "time_source": "filename",
+          "fps": 20.03,
+          "frames": 175,
+          "duration": 8.74,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014714.mp4",
+          "name": "20260909_014714.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:47:14",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 240,
+          "duration": 8.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014714484.mp4",
+          "name": "VID_20260909_014714484.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:47:14",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 445,
+          "duration": 7.42,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2829.MOV",
+          "name": "IMG_2829.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:47:15",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 228,
+          "duration": 7.6,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "val_007",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_44_34_Pro.mp4",
+          "name": "WIN_20260909_01_44_34_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:44:34",
+          "time_source": "filename",
+          "fps": 20.04,
+          "frames": 135,
+          "duration": 6.74,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "val_008",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_015050954.mp4",
+          "name": "VID_20260909_015050954.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:50:50",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 437,
+          "duration": 7.29,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_50_51_Pro.mp4",
+          "name": "WIN_20260909_01_50_51_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:50:51",
+          "time_source": "filename",
+          "fps": 29.23,
+          "frames": 239,
+          "duration": 8.18,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_015051.mp4",
+          "name": "20260909_015051.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:50:51",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 221,
+          "duration": 7.37,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2842.MOV",
+          "name": "IMG_2842.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:50:52",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 199,
+          "duration": 6.63,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "val_009",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013758786.mp4",
+          "name": "VID_20260909_013758786.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:37:58",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 164,
+          "duration": 5.49,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_37_59_Pro.mp4",
+          "name": "WIN_20260909_01_37_59_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:37:59",
+          "time_source": "filename",
+          "fps": 28.82,
+          "frames": 161,
+          "duration": 5.59,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013759.mp4",
+          "name": "20260909_013759.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:37:59",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 159,
+          "duration": 5.3,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2811.MOV",
+          "name": "IMG_2811.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:37:59",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 153,
+          "duration": 5.1,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "val_010",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013321.mp4",
+          "name": "20260909_013321.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:33:21",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 185,
+          "duration": 6.17,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013321661.mp4",
+          "name": "VID_20260909_013321661.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:33:21",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 151,
+          "duration": 5.06,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_33_22_Pro.mp4",
+          "name": "WIN_20260909_01_33_22_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:33:22",
+          "time_source": "filename",
+          "fps": 20.09,
+          "frames": 109,
+          "duration": 5.43,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2798.MOV",
+          "name": "IMG_2798.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:33:22",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 142,
+          "duration": 4.73,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "val_011",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014912.mp4",
+          "name": "20260909_014912.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:49:12",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 214,
+          "duration": 7.13,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014912404.mp4",
+          "name": "VID_20260909_014912404.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:49:12",
+          "time_source": "filename",
+          "fps": 59.97,
+          "frames": 377,
+          "duration": 6.29,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_49_13_Pro.mp4",
+          "name": "WIN_20260909_01_49_13_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:49:13",
+          "time_source": "filename",
+          "fps": 30.08,
+          "frames": 206,
+          "duration": 6.85,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2836.MOV",
+          "name": "IMG_2836.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:49:13",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 183,
+          "duration": 6.1,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "val_012",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_35_11_Pro.mp4",
+          "name": "WIN_20260909_01_35_11_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:35:11",
+          "time_source": "filename",
+          "fps": 19.58,
+          "frames": 125,
+          "duration": 6.39,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013511538.mp4",
+          "name": "VID_20260909_013511538.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:35:11",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 164,
+          "duration": 5.49,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013512.mp4",
+          "name": "20260909_013512.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:35:12",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 182,
+          "duration": 6.07,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2804.MOV",
+          "name": "IMG_2804.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:35:12",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 172,
+          "duration": 5.73,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "val_013",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_48_45_Pro.mp4",
+          "name": "WIN_20260909_01_48_45_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:48:45",
+          "time_source": "filename",
+          "fps": 29.32,
+          "frames": 229,
+          "duration": 7.81,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014845.mp4",
+          "name": "20260909_014845.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:48:45",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 207,
+          "duration": 6.9,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014845051.mp4",
+          "name": "VID_20260909_014845051.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:48:45",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 433,
+          "duration": 7.22,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2834.MOV",
+          "name": "IMG_2834.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:48:46",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 208,
+          "duration": 6.93,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "val_014",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_02_08_Pro.mp4",
+          "name": "WIN_20260909_02_02_08_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:02:08",
+          "time_source": "filename",
+          "fps": 20.06,
+          "frames": 130,
+          "duration": 6.48,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020208474.mp4",
+          "name": "VID_20260909_020208474.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:02:08",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 360,
+          "duration": 6.0,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020208.mp4",
+          "name": "20260909_020208.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:02:08",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 205,
+          "duration": 6.83,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2846.MOV",
+          "name": "IMG_2846.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:02:09",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 204,
+          "duration": 6.8,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "trial": "test_000",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_04_42_Pro.mp4",
+          "name": "WIN_20260909_01_04_42_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:04:42",
+          "time_source": "filename",
+          "fps": 19.77,
+          "frames": 161,
+          "duration": 8.15,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2771.MOV",
+          "name": "IMG_2771.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:04:43",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 231,
+          "duration": 7.7,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "test_001",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/VID20260907231202.mp4",
+          "name": "VID20260907231202.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-07T23:12:02",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 335,
+          "duration": 11.16,
+          "width": 720,
+          "height": 1280
+        },
+        {
+          "path": "videos/SIH data/Correct/Top Diagonal View Bhim/VID_20260907_231204196.mp4",
+          "name": "VID_20260907_231204196.mp4",
+          "outcome": "Correct",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagonal View Bhim",
+          "t": "2026-09-07T23:12:04",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 300,
+          "duration": 10.04,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2759.MOV",
+          "name": "IMG_2759.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-07T23:12:05",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 288,
+          "duration": 9.6,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260907_23_12_07_Pro.mp4",
+          "name": "WIN_20260907_23_12_07_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-07T23:12:07",
+          "time_source": "filename",
+          "fps": 29.47,
+          "frames": 349,
+          "duration": 11.84,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "test_002",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_15_10_Pro.mp4",
+          "name": "WIN_20260909_01_15_10_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:15:10",
+          "time_source": "filename",
+          "fps": 30.07,
+          "frames": 255,
+          "duration": 8.48,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011511.mp4",
+          "name": "20260909_011511.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:15:11",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 223,
+          "duration": 7.43,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2787.MOV",
+          "name": "IMG_2787.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:15:11",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 224,
+          "duration": 7.47,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "test_003",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011455.mp4",
+          "name": "20260909_011455.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:14:55",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 224,
+          "duration": 7.47,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_14_56_Pro.mp4",
+          "name": "WIN_20260909_01_14_56_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:14:56",
+          "time_source": "filename",
+          "fps": 30.05,
+          "frames": 226,
+          "duration": 7.52,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2786.MOV",
+          "name": "IMG_2786.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:14:56",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 205,
+          "duration": 6.83,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "test_004",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_05_57_Pro.mp4",
+          "name": "WIN_20260909_01_05_57_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:05:57",
+          "time_source": "filename",
+          "fps": 19.61,
+          "frames": 139,
+          "duration": 7.09,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2773.MOV",
+          "name": "IMG_2773.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:05:57",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 216,
+          "duration": 7.2,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_005",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_13_49_Pro.mp4",
+          "name": "WIN_20260909_01_13_49_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:13:49",
+          "time_source": "filename",
+          "fps": 20.04,
+          "frames": 160,
+          "duration": 7.99,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "test_006",
+      "clips": [
+        {
+          "path": "videos/SIH data/Correct/Mid Right vids abhi/20260909_011548.mp4",
+          "name": "20260909_011548.mp4",
+          "outcome": "Correct",
+          "view": "mid_right",
+          "view_dir": "Mid Right vids abhi",
+          "t": "2026-09-09T01:15:48",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 262,
+          "duration": 8.73,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Correct/front view (laptop)/WIN_20260909_01_15_48_Pro.mp4",
+          "name": "WIN_20260909_01_15_48_Pro.mp4",
+          "outcome": "Correct",
+          "view": "front",
+          "view_dir": "front view (laptop)",
+          "t": "2026-09-09T01:15:48",
+          "time_source": "filename",
+          "fps": 30.1,
+          "frames": 277,
+          "duration": 9.2,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Correct/left view ( aditya )/IMG_2789.MOV",
+          "name": "IMG_2789.MOV",
+          "outcome": "Correct",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:15:49",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 226,
+          "duration": 7.53,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_007",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_31_25_Pro.mp4",
+          "name": "WIN_20260909_01_31_25_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:31:25",
+          "time_source": "filename",
+          "fps": 20.08,
+          "frames": 125,
+          "duration": 6.23,
+          "width": 1280,
+          "height": 720
+        }
+      ]
+    },
+    {
+      "trial": "test_008",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014926.mp4",
+          "name": "20260909_014926.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:49:26",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 249,
+          "duration": 8.3,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014926736.mp4",
+          "name": "VID_20260909_014926736.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:49:26",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 496,
+          "duration": 8.27,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_49_27_Pro.mp4",
+          "name": "WIN_20260909_01_49_27_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:49:27",
+          "time_source": "filename",
+          "fps": 30.07,
+          "frames": 268,
+          "duration": 8.91,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2837.MOV",
+          "name": "IMG_2837.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:49:27",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 233,
+          "duration": 7.77,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_009",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013212675.mp4",
+          "name": "VID_20260909_013212675.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:32:12",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 175,
+          "duration": 5.86,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_32_13_Pro.mp4",
+          "name": "WIN_20260909_01_32_13_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:32:13",
+          "time_source": "filename",
+          "fps": 20.05,
+          "frames": 120,
+          "duration": 5.99,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2795.MOV",
+          "name": "IMG_2795.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:32:13",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 163,
+          "duration": 5.43,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013214.mp4",
+          "name": "20260909_013214.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:32:14",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 141,
+          "duration": 4.7,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_010",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014820.mp4",
+          "name": "20260909_014820.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:48:20",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 190,
+          "duration": 6.33,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014820286.mp4",
+          "name": "VID_20260909_014820286.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:48:20",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 369,
+          "duration": 6.15,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_48_21_Pro.mp4",
+          "name": "WIN_20260909_01_48_21_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:48:21",
+          "time_source": "filename",
+          "fps": 28.87,
+          "frames": 195,
+          "duration": 6.75,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2832.MOV",
+          "name": "IMG_2832.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:48:21",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 179,
+          "duration": 5.97,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014831817.mp4",
+          "name": "VID_20260909_014831817.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:48:31",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 386,
+          "duration": 6.44,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_48_32_Pro.mp4",
+          "name": "WIN_20260909_01_48_32_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:48:32",
+          "time_source": "filename",
+          "fps": 30.02,
+          "frames": 209,
+          "duration": 6.96,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014832.mp4",
+          "name": "20260909_014832.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:48:32",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 177,
+          "duration": 5.9,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2833.MOV",
+          "name": "IMG_2833.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:48:33",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 175,
+          "duration": 5.83,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "trial": "test_011",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_48_59_Pro.mp4",
+          "name": "WIN_20260909_01_48_59_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:48:59",
+          "time_source": "filename",
+          "fps": 28.83,
+          "frames": 209,
+          "duration": 7.25,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014859.mp4",
+          "name": "20260909_014859.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:48:59",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 194,
+          "duration": 6.47,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014859410.mp4",
+          "name": "VID_20260909_014859410.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:48:59",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 372,
+          "duration": 6.2,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2835.MOV",
+          "name": "IMG_2835.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:49:00",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 169,
+          "duration": 5.63,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_012",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_014151927.mp4",
+          "name": "VID_20260909_014151927.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:41:51",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 175,
+          "duration": 5.86,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_41_52_Pro.mp4",
+          "name": "WIN_20260909_01_41_52_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:41:52",
+          "time_source": "filename",
+          "fps": 19.57,
+          "frames": 124,
+          "duration": 6.34,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_014152.mp4",
+          "name": "20260909_014152.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:41:52",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 173,
+          "duration": 5.77,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2819.MOV",
+          "name": "IMG_2819.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:41:52",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 158,
+          "duration": 5.27,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_013",
+      "clips": [
+        {
+          "path": "videos/SIH data/Incorrect/Front view(Laptop)/WIN_20260909_01_32_40_Pro.mp4",
+          "name": "WIN_20260909_01_32_40_Pro.mp4",
+          "outcome": "Incorrect",
+          "view": "front",
+          "view_dir": "Front view(Laptop)",
+          "t": "2026-09-09T01:32:40",
+          "time_source": "filename",
+          "fps": 19.64,
+          "frames": 94,
+          "duration": 4.79,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Mid right view abhi or arjan/20260909_013240.mp4",
+          "name": "20260909_013240.mp4",
+          "outcome": "Incorrect",
+          "view": "mid_right",
+          "view_dir": "Mid right view abhi or arjan",
+          "t": "2026-09-09T01:32:40",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 173,
+          "duration": 5.77,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "videos/SIH data/Incorrect/Top Diagnol view Bhim/VID_20260909_013240389.mp4",
+          "name": "VID_20260909_013240389.mp4",
+          "outcome": "Incorrect",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol view Bhim",
+          "t": "2026-09-09T01:32:40",
+          "time_source": "filename",
+          "fps": 29.87,
+          "frames": 153,
+          "duration": 5.12,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Incorrect/left view ( aditya )/IMG_2796.MOV",
+          "name": "IMG_2796.MOV",
+          "outcome": "Incorrect",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T01:32:41",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 145,
+          "duration": 4.83,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "trial": "test_014",
+      "clips": [
+        {
+          "path": "videos/SIH data/Partially finished/Top Diagnol View Bhim/VID_20260909_020253608.mp4",
+          "name": "VID_20260909_020253608.mp4",
+          "outcome": "Partially finished",
+          "view": "top_diagonal",
+          "view_dir": "Top Diagnol View Bhim",
+          "t": "2026-09-09T02:02:53",
+          "time_source": "filename",
+          "fps": 59.98,
+          "frames": 243,
+          "duration": 4.05,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Front view(laptop)/WIN_20260909_02_02_54_Pro.mp4",
+          "name": "WIN_20260909_02_02_54_Pro.mp4",
+          "outcome": "Partially finished",
+          "view": "front",
+          "view_dir": "Front view(laptop)",
+          "t": "2026-09-09T02:02:54",
+          "time_source": "filename",
+          "fps": 15.56,
+          "frames": 70,
+          "duration": 4.5,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "path": "videos/SIH data/Partially finished/Top mid right view abhi/20260909_020254.mp4",
+          "name": "20260909_020254.mp4",
+          "outcome": "Partially finished",
+          "view": "mid_right",
+          "view_dir": "Top mid right view abhi",
+          "t": "2026-09-09T02:02:54",
+          "time_source": "filename",
+          "fps": 30.0,
+          "frames": 121,
+          "duration": 4.03,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "path": "videos/SIH data/Partially finished/left view ( aditya )/IMG_2848.MOV",
+          "name": "IMG_2848.MOV",
+          "outcome": "Partially finished",
+          "view": "left",
+          "view_dir": "left view ( aditya )",
+          "t": "2026-09-09T02:02:54",
+          "time_source": "quicktime+IST",
+          "fps": 30.0,
+          "frames": 128,
+          "duration": 4.27,
+          "width": 1080,
+          "height": 1920
+        }
+      ]
+    }
+  ]
+}
